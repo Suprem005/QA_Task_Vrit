@@ -3,6 +3,9 @@
 __pycache__/
 *.py[cod]
 
+#secret data file
+my_secret.py
+
 # Virtual environments
 venv/
 .venv/
